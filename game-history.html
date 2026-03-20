@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Portal - Game History</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">Game Portal</h1>
+            <div class="nav-user">
+                <span id="userName">Welcome, Guest</span>
+                <span class="balance">Balance: <span id="userBalance">0</span> Coins</span>
+                <button class="btn btn-small" onclick="location.href='home.html'">Back to Home</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="history-box">
+            <h2>Game History</h2>
+            <table class="history-table">
+                <thead>
+                    <tr>
+                        <th>Game</th>
+                        <th>Date</th>
+                        <th>Result</th>
+                        <th>Coins Won/Lost</th>
+                    </tr>
+                </thead>
+                <tbody id="historyBody">
+                    <tr>
+                        <td colspan="4">No game history found</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

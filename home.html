@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Portal - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">Game Portal</h1>
+            <div class="nav-user">
+                <span id="userName">Welcome, Guest</span>
+                <span class="balance">Balance: <span id="userBalance">0</span> Coins</span>
+                <button class="btn btn-small" onclick="location.href='account.html'">Account</button>
+                <button class="btn btn-small btn-logout" onclick="logout()">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="game-grid">
+            <div class="game-card" onclick="location.href='memory-game.html'">
+                <h2>Memory Card Game</h2>
+                <p>Test your memory with this classic card matching game!</p>
+                <div class="game-price">Play: 10 Coins</div>
+            </div>
+            <div class="game-card" onclick="location.href='guess-number.html'">
+                <h2>Guess the Number</h2>
+                <p>Try to guess the secret number between 1-100!</p>
+                <div class="game-price">Play: 5 Coins</div>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button class="btn btn-primary" onclick="location.href='recharge.html'">Recharge Coins</button>
+            <button class="btn" onclick="location.href='game-history.html'">View Game History</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

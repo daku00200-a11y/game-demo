@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Portal - Recharge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">Game Portal</h1>
+            <div class="nav-user">
+                <span id="userName">Welcome, Guest</span>
+                <span class="balance">Balance: <span id="userBalance">0</span> Coins</span>
+                <button class="btn btn-small" onclick="location.href='home.html'">Back to Home</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="recharge-box">
+            <h2>Recharge Coins</h2>
+            <div class="recharge-options">
+                <div class="recharge-item" onclick="selectRecharge(100)">
+                    <h3>100 Coins</h3>
+                    <p>₹ 100 INR</p>
+                </div>
+                <div class="recharge-item" onclick="selectRecharge(500)">
+                    <h3>500 Coins</h3>
+                    <p>₹ 450 INR (10% OFF)</p>
+                </div>
+                <div class="recharge-item" onclick="selectRecharge(1000)">
+                    <h3>1000 Coins</h3>
+                    <p>₹ 800 INR (20% OFF)</p>
+                </div>
+            </div>
+            <div class="selected-amount">
+                Selected: <span id="selectedCoins">0</span> Coins
+            </div>
+            <button class="btn btn-primary" id="rechargeBtn" onclick="processRecharge()" disabled>Proceed to Payment</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Portal - Account</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">Game Portal</h1>
+            <div class="nav-user">
+                <span id="userName">Welcome, Guest</span>
+                <span class="balance">Balance: <span id="userBalance">0</span> Coins</span>
+                <button class="btn btn-small" onclick="location.href='home.html'">Back to Home</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="account-box">
+            <h2>Account Settings</h2>
+            <div class="account-info">
+                <div class="info-item">
+                    <label>Username:</label>
+                    <span id="accountUsername">-</span>
+                </div>
+                <div class="info-item">
+                    <label>Email:</label>
+                    <span id="accountEmail">-</span>
+                </div>
+                <div class="info-item">
+                    <label>Member Since:</label>
+                    <span id="accountJoinDate">-</span>
+                </div>
+            </div>
+            <div class="account-actions">
+                <button class="btn" onclick="changePassword()">Change Password</button>
+                <button class="btn btn-secondary" onclick="location.href='game-history.html'">View Game History</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

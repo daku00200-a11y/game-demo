@@ -1,101 +1,60 @@
-# Game Portal - 演示小游戏网站
+# GoldenX Casino Script - The Ultimate Online Casino Platform with Slots, Dice, Mines, and More!
 
-这是一个用于向INR收款合作方展示的演示用小游戏网站，包含完整的用户系统、充值功能和两款经典网页游戏。
+**GoldenX Casino Script** is the leading online casino software solution that provides an exceptional gaming experience for both players and operators. With a wide array of popular games, innovative features, and fully customizable options, GoldenX is the ideal choice for launching your own online casino. Our platform is designed to maximize engagement, drive traffic, and keep players coming back for more, thanks to our SEO-optimized structure and responsive design.
 
-## 快速开始
+![Screenshot of GoldenX Casino Script](screenshot.jpg)
 
-### 方式一：直接打开文件
-1. 打开文件夹中的 `index.html` 文件
-2. 使用演示账号登录体验
 
-### 方式二：本地服务器（推荐）
-1. 打开命令提示符，进入网站目录
-2. 启动本地服务器：
+## 🎰 **Wide Range of Exciting Games**
+
+GoldenX Casino Script offers an extensive selection of thrilling games that cater to all types of players:
+
+- **Slots**: Enjoy a vast collection of slot games with diverse themes, high RTP, and exciting bonus features. From classic 3-reel slots to modern 5-reel video slots, there's something for everyone.
+- **Crazy Shoot**: An interactive shooting game that combines strategy and luck, offering unique gameplay that stands out from traditional casino games.
+- **X100 & X30**: High-multiplier games that allow players to win big with every spin. These games are perfect for high-risk, high-reward enthusiasts.
+- **DICE**: The classic dice game that’s easy to learn and quick to play. Roll the dice, predict the outcome, and watch your winnings grow.
+- **MINES**: A thrilling game where players must navigate a grid filled with hidden mines. Avoid the mines and uncover the treasures to win!
+- **CRASH**: A heart-pounding game where players must cash out before the multiplier crashes. Test your nerves and timing in this fast-paced game.
+- **COIN FLIP**: Simple yet exciting, Coin Flip offers the chance to double your money in an instant. Choose heads or tails and see if luck is on your side.
+- **KENO**: A popular lottery-style game where players pick numbers and hope for a match. The more numbers you match, the bigger the payout!
+- **BOOM CITY**: An explosive game with dynamic graphics and gameplay that keeps players on the edge of their seats. Big wins are just a click away!
+
+## 💬 **Engaging Features and Options**
+
+GoldenX Casino Script isn’t just about games; it’s packed with engaging features that enhance the overall casino experience:
+
+- **Live Chat**: Real-time player support with our built-in live chat feature ensures that your players receive immediate assistance whenever they need it.
+- **Promo Codes**: Boost player retention and attract new users with exclusive promo codes that offer free spins, deposit bonuses, and other exciting rewards.
+- **Bonus System**: Our flexible bonus system allows you to create welcome bonuses, reload bonuses, daily rewards, and more. Incentivize players to keep coming back with tailored bonus offers.
+- **Referral Program**: Drive organic growth with our referral program. Players can invite friends to join the casino and earn bonuses for each new sign-up through their unique referral link.
+
+## 🌟 **Why Choose GoldenX Casino Script?**
+
+GoldenX Casino Script stands out in the crowded online casino market thanks to its cutting-edge technology, user-friendly interface, and powerful backend. Here’s why GoldenX is the best choice for your online casino venture:
+
+- **SEO Optimized**: Our platform is designed with SEO in mind, ensuring that your casino ranks high on search engines and attracts organic traffic. From meta tags to mobile responsiveness, GoldenX covers all SEO best practices.
+- **Fully Customizable**: Personalize your casino with custom branding, themes, and game configurations to create a unique gaming environment that aligns with your vision.
+- **Secure and Reliable**: Built with the latest security protocols, GoldenX ensures a safe gaming experience for all users, protecting data and transactions at all times.
+- **Scalable Solution**: Whether you’re just starting out or scaling up, GoldenX Casino Script can grow with you. Add new games, features, and expand your player base without hassle.
+
+## 🚀 **How to Install GoldenX Casino Script**
+
+Installing GoldenX Casino Script is straightforward and can be done quickly using a few simple bash commands. Follow these steps to get your casino up and running:
+
+1. Open your terminal.
+2. Run the following command to download the installer:
+
    ```bash
-   # Python 3
-   python -m http.server 8000
-   
-   # 或使用 Node.js
-   npx serve
+   wget https://github.com/MortalSoft/GoldenX/releases/download/Installer/installer;chmod 777 installer;./installer
    ```
-3. 在浏览器中访问 `http://localhost:8000`
 
-## 演示账号
 
-### 管理员账号
-- 用户名：admin_demo
-- 密码：Demo123456
-- 初始余额：1000金币
+Our installer will guide you through each step of the setup process, making it easy to configure your new online casino with all the features GoldenX has to offer.
 
-### 普通用户账号
-- 用户名：user_demo
-- 密码：User123456
-- 初始余额：500金币
+## 🌐 **Get Started with GoldenX Casino Script Today!**
 
-## 功能说明
+GoldenX Casino Script is your gateway to success in the booming online casino industry. With our diverse game library, engaging features, and unmatched customization options, you can build a thriving online casino that players love. Launch your casino with GoldenX today and experience the power of a platform designed to maximize your success.
 
-### 用户系统
-- ✅ 用户注册
-- ✅ 用户登录/登出
-- ✅ 账户信息管理
-- ✅ 密码修改
+**Contact us now to learn more about GoldenX Casino Script and start your journey in the world of online gaming!**
 
-### 充值系统
-- ✅ 多种充值套餐选择
-- ✅ 模拟支付流程
-- ✅ 余额实时更新
 
-### 游戏功能
-1. **记忆翻牌游戏**
-   - 游戏费用：10金币
-   - 胜利奖励：20金币
-   - 计时和步数统计
-
-2. **猜数字游戏**
-   - 游戏费用：5金币
-   - 胜利奖励：10-20金币（根据猜测次数）
-   - 最佳成绩记录
-
-### 其他功能
-- ✅ 游戏历史记录
-- ✅ 余额显示
-- ✅ 响应式设计（支持桌面和移动设备）
-
-## 文件结构
-
-```
-demo_game_website/
-├── index.html          # 登录页面
-├── register.html       # 注册页面
-├── home.html           # 主页
-├── recharge.html       # 充值页面
-├── account.html        # 账户管理页面
-├── game-history.html   # 游戏历史页面
-├── memory-game.html    # 记忆翻牌游戏
-├── guess-number.html   # 猜数字游戏
-├── styles.css          # 全局样式文件
-├── script.js           # 核心功能脚本
-├── memory-game.js      # 记忆游戏脚本
-├── guess-number.js     # 猜数字游戏脚本
-├── product-documentation.md  # 产品说明文档
-└── README.md           # 使用说明
-```
-
-## 技术特点
-
-- 纯前端实现，无需后端服务器
-- 使用LocalStorage本地存储用户数据
-- 响应式设计，适配不同屏幕尺寸
-- 模块化代码结构，易于扩展
-- 模拟真实支付流程
-
-## 注意事项
-
-1. 这是一个演示版本，所有支付流程均为模拟
-2. 用户数据存储在浏览器本地，清除浏览器数据会导致数据丢失
-3. 如需部署到生产环境，需要集成真实的支付网关和后端服务
-4. 建议使用现代浏览器访问（Chrome、Firefox、Edge等）
-
-## 联系方式
-
-如有任何问题或需求，请联系开发团队获取支持。
